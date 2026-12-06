@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/absozero.github.io.ico",
     "slug": "portfolio",
     "status": "down",
-    "uptime": "76.37%",
+    "uptime": "76.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.19%",
+    "uptimeYear": "0.00%",
     "time": 84,
-    "timeDay": 150,
-    "timeWeek": 68,
+    "timeDay": 33,
+    "timeWeek": 65,
     "timeMonth": 35,
     "timeYear": 67,
     "dailyMinutesDown": {
-      "2026-12-05": 401,
+      "2026-12-06": 389,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -379,8 +380,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -389,18 +389,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/absozero.github.io.ico",
     "slug": "blog",
     "status": "down",
-    "uptime": "78.67%",
+    "uptime": "78.62%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.19%",
+    "uptimeYear": "0.00%",
     "time": 54,
-    "timeDay": 21,
-    "timeWeek": 36,
+    "timeDay": 22,
+    "timeWeek": 27,
     "timeMonth": 32,
     "timeYear": 40,
     "dailyMinutesDown": {
-      "2026-12-05": 401,
+      "2026-12-06": 389,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -763,8 +764,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/absozero.github.io.ico",
     "slug": "galact",
     "status": "down",
-    "uptime": "78.69%",
+    "uptime": "78.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.19%",
+    "uptimeYear": "0.00%",
     "time": 53,
-    "timeDay": 55,
-    "timeWeek": 48,
+    "timeDay": 21,
+    "timeWeek": 44,
     "timeMonth": 42,
     "timeYear": 38,
     "dailyMinutesDown": {
-      "2026-12-05": 402,
+      "2026-12-06": 389,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1147,8 +1148,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -1157,18 +1157,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/absozero.github.io.ico",
     "slug": "bosa-bot",
     "status": "down",
-    "uptime": "78.69%",
+    "uptime": "78.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.19%",
+    "uptimeYear": "0.00%",
     "time": 53,
-    "timeDay": 22,
-    "timeWeek": 39,
+    "timeDay": 25,
+    "timeWeek": 38,
     "timeMonth": 29,
     "timeYear": 37,
     "dailyMinutesDown": {
-      "2026-12-05": 402,
+      "2026-12-06": 389,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1531,8 +1532,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -1541,18 +1541,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/github.com.ico",
     "slug": "my-github",
     "status": "down",
-    "uptime": "78.68%",
+    "uptime": "78.63%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.19%",
-    "time": 195,
-    "timeDay": 107,
-    "timeWeek": 130,
+    "uptimeYear": "0.00%",
+    "time": 194,
+    "timeDay": 25,
+    "timeWeek": 121,
     "timeMonth": 70,
-    "timeYear": 104,
+    "timeYear": 103,
     "dailyMinutesDown": {
-      "2026-12-05": 402,
+      "2026-12-06": 389,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1915,8 +1916,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   }
 ]
